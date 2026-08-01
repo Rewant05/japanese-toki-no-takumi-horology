@@ -12,8 +12,8 @@ export default function HeritagePage() {
   return (
     <>
       <PageIntro
-        eyebrow="Heritage"
-        title="工芸の余白と、計測の厳しさ。"
+        eyebrow="系譜"
+        title="流行よりも長く現役で動くために。"
         lead="時ノ匠の時計づくりは、漆、金属研磨、和紙、庭園の配置、精密測定の現場から着想を得ています。過去をなぞるのではなく、腕時計として今日使える形へ翻訳します。"
       />
       <HeritageSection />

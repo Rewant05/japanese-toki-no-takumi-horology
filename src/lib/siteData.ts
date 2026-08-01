@@ -123,27 +123,27 @@ export const collections: WatchCollection[] = [
 
 export const timelineSteps = [
   {
-    label: "Design",
+    label: "意匠",
     title: "意匠設計",
     text: "和紙の陰影、漆の深度、庭石の稜線を観察し、ケース径と針長を 0.1mm 単位で整えます。",
   },
   {
-    label: "Movement",
+    label: "機構",
     title: "機械調整",
     text: "香箱、輪列、脱進機の摩擦を測り、姿勢差を抑えるための微細な受け調整を行います。",
   },
   {
-    label: "Assembly",
+    label: "組立",
     title: "手組み",
     text: "一人の時計師が受け持つ範囲を明確にし、注油量と締付感を記録しながら組み上げます。",
   },
   {
-    label: "Polishing",
+    label: "研磨",
     title: "研磨",
     text: "鏡面、筋目、面取りの境界を曖昧にせず、光が稜線で止まるまで手作業で磨き込みます。",
   },
   {
-    label: "Inspection",
+    label: "検査",
     title: "検査",
     text: "15 日間の歩度、巻上げ効率、防水、外装検査を経て、担当時計師の署名を添えます。",
   },

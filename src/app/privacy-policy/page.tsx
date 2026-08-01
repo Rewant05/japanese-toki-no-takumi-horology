@@ -41,8 +41,8 @@ export default function PrivacyPolicyPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Privacy Policy"
-        title="個人情報の取り扱いについて。"
+        eyebrow="プライバシーポリシー"
+        title="個人情報の保護について"
         lead="時ノ匠は、お客様の信頼を時計づくりと同じ精度で守るため、取得する情報と利用目的を明確にします。"
       />
       <section className="section-shell">

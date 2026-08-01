@@ -24,7 +24,7 @@ export default function WatchSpecs({
   return (
     <section className="section-shell" aria-labelledby="specs-title">
       <div className="section-heading">
-        <p className="micro-label">Watch Specifications</p>
+        <p className="micro-label">時計仕様</p>
         <h2 id="specs-title">{title}</h2>
         <p>{lead}</p>
       </div>
@@ -34,7 +34,7 @@ export default function WatchSpecs({
           <article key={watch.slug} className="spec-card reveal-panel">
             <div className="flex flex-col gap-2 border-b border-white/10 pb-5 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <p className="text-xs uppercase tracking-[0.24em] text-steel">{watch.nameEn}</p>
+                <p className="text-xs tracking-[0.18em] text-steel">特別限定作</p>
                 <h3 className="mt-2 text-3xl font-semibold text-ivory">{watch.nameJa}</h3>
               </div>
               <p className="text-sm text-gold">{watch.limited}</p>

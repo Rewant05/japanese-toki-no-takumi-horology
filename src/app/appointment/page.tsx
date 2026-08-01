@@ -12,7 +12,7 @@ export default function AppointmentPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Appointment"
+        eyebrow="来店予約"
         title="時計を選ぶ時間も、設計の一部です。"
         lead="初回相談は約 75 分。ご希望のモデル、装用シーン、腕周り、納期、保証、メンテナンス計画まで、時計師が一つずつ確認します。"
       />

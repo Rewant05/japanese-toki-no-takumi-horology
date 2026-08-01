@@ -13,7 +13,7 @@ export default function CollectionsPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Collections"
+        eyebrow="コレクション"
         title="五つの情景、五つの精度。"
         lead="月影、雪輪、黒曜、暁光、静刻。それぞれのモデルは、ダイヤルの質感、ムーブメントの性格、装用シーンまで異なる一本として設計されています。"
       />

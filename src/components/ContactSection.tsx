@@ -9,7 +9,7 @@ export default function ContactSection({ mode = "contact" }: ContactSectionProps
     <section className="section-shell" aria-labelledby="contact-title">
       <div className="contact-grid">
         <div className="reveal-panel">
-          <p className="micro-label">{isAppointment ? "Appointment" : "Contact"}</p>
+          <p className="micro-label">{isAppointment ? "来店予約" : "お問い合わせ"}</p>
           <h2 id="contact-title" className="mt-4 text-balance text-4xl font-semibold leading-tight text-ivory sm:text-5xl">
             {isAppointment ? "完全予約制の静かな相談室へ。" : "ご相談は、時計師の目線で承ります。"}
           </h2>
@@ -21,15 +21,15 @@ export default function ContactSection({ mode = "contact" }: ContactSectionProps
 
           <div className="mt-8 grid gap-4 text-sm text-ivory/70">
             <div className="info-line">
-              <span>Atelier</span>
+              <span>アトリエ</span>
               <p>東京都中央区銀座 6-8-18 時ノ匠 銀座アトリエ</p>
             </div>
             <div className="info-line">
-              <span>Hours</span>
+              <span>営業時間</span>
               <p>11:00-19:00 / 水曜定休 / 完全予約制</p>
             </div>
             <div className="info-line">
-              <span>Email</span>
+              <span>メールアドレス</span>
               <p>concierge@tokinotakumi.jp</p>
             </div>
           </div>

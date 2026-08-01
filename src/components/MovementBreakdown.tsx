@@ -1,10 +1,10 @@
-const gearTeeth = Array.from({ length: 14 }, (_, index) => index);
+const gearTeeth = Array.from({ length: 16 }, (_, index) => index);
 
 export default function MovementBreakdown() {
   return (
     <section className="section-shell" aria-labelledby="movement-title">
       <div className="section-heading">
-        <p className="micro-label">Movement Breakdown</p>
+        <p className="micro-label">ムーブメント構造</p>
         <h2 id="movement-title">分解図で見る、静かな力学。</h2>
         <p>
           テンプの往復、香箱のほどける力、輪列の伝達。時ノ匠のムーブメントは、見えない摩擦を減らすための手調整から始まります。
@@ -42,69 +42,69 @@ export default function MovementBreakdown() {
               />
             </g>
 
-            <g className="gear gear-clockwise" style={{ transformOrigin: "392px 224px" }}>
-              <circle cx="392" cy="224" r="58" fill="url(#steelCore)" opacity="0.25" />
-              <circle cx="392" cy="224" r="41" fill="rgba(8,9,13,0.82)" stroke="#8f969a" strokeWidth="2" />
-              <circle cx="392" cy="224" r="11" fill="#c8a95a" />
+            <g className="gear gear-clockwise" style={{ transformOrigin: "380px 230px" }}>
+              <circle cx="380" cy="230" r="55" fill="url(#steelCore)" opacity="0.25" />
+              <circle cx="380" cy="230" r="45" fill="rgba(8,9,13,0.82)" stroke="#8f969a" strokeWidth="2" />
+              <circle cx="380" cy="230" r="11" fill="#c8a95a" />
               {gearTeeth.map((tooth) => (
                 <line
                   key={tooth}
-                  x1="392"
-                  y1="154"
-                  x2="392"
-                  y2="174"
+                  x1="380"
+                  y1="164"
+                  x2="380"
+                  y2="182"
                   stroke="#8f969a"
                   strokeWidth="5"
                   strokeLinecap="round"
-                  transform={`rotate(${tooth * 25.72} 392 224)`}
+                  transform={`rotate(${tooth * 22.5} 380 230)`}
                 />
               ))}
             </g>
 
-            <g className="gear gear-counter" style={{ transformOrigin: "500px 258px" }}>
-              <circle cx="500" cy="258" r="44" fill="rgba(143,150,154,0.13)" stroke="#8f969a" strokeWidth="2" />
-              <circle cx="500" cy="258" r="9" fill="#f5efe3" />
-              {gearTeeth.slice(0, 10).map((tooth) => (
+            <g className="gear gear-counter" style={{ transformOrigin: "490px 215px" }}>
+              <circle cx="490" cy="215" r="38" fill="rgba(143,150,154,0.13)" stroke="#8f969a" strokeWidth="2" />
+              <circle cx="490" cy="215" r="9" fill="#f5efe3" />
+              {gearTeeth.slice(0, 12).map((tooth) => (
                 <line
                   key={tooth}
-                  x1="500"
-                  y1="204"
-                  x2="500"
-                  y2="218"
+                  x1="490"
+                  y1="169"
+                  x2="490"
+                  y2="183"
                   stroke="#8f969a"
                   strokeWidth="4"
                   strokeLinecap="round"
-                  transform={`rotate(${tooth * 36} 500 258)`}
+                  transform={`rotate(${tooth * 30} 490 215)`}
                 />
               ))}
             </g>
 
             <g className="balance-assembly">
-              <circle cx="545" cy="167" r="55" fill="rgba(216,168,173,0.06)" stroke="#d8a8ad" strokeWidth="2" />
-              <circle cx="545" cy="167" r="38" fill="none" stroke="#8f969a" strokeWidth="2" />
-              <line x1="507" y1="167" x2="583" y2="167" stroke="#d8a8ad" strokeWidth="2" />
-              <line x1="545" y1="129" x2="545" y2="205" stroke="#d8a8ad" strokeWidth="2" />
-              <circle cx="545" cy="167" r="8" fill="#c8a95a" />
+              <circle cx="585" cy="190" r="52" fill="rgba(216,168,173,0.06)" stroke="#d8a8ad" strokeWidth="2" />
+              <circle cx="585" cy="190" r="36" fill="none" stroke="#8f969a" strokeWidth="2" />
+              <line x1="547" y1="190" x2="623" y2="190" stroke="#d8a8ad" strokeWidth="2" />
+              <line x1="585" y1="152" x2="585" y2="228" stroke="#d8a8ad" strokeWidth="2" />
+              <circle cx="585" cy="190" r="8" fill="#c8a95a" />
             </g>
 
-            <path d="M291 230h44M449 238l25 9M516 222l16-26" stroke="rgba(245,239,227,0.25)" strokeWidth="2" strokeDasharray="6 7" />
+            <path d="M291 230h44M435 230l35-7M530 205l25-8" stroke="rgba(245,239,227,0.25)" strokeWidth="2" strokeDasharray="6 7" />
           </svg>
 
           <div className="movement-label label-case">
-            <span>Case</span>
-            外装
+            <span>構造</span>
+            外装ケース
           </div>
           <div className="movement-label label-main">
-            <span>Mainspring</span>
-            香箱
+            <span>動力</span>
+            香箱・ゼンマイ
           </div>
           <div className="movement-label label-gear">
-            <span>Gear Train</span>
-            輪列
+            <span>伝達</span>
+            精密輪列
           </div>
           <div className="movement-label label-balance">
-            <span>Balance</span>
-            テンプ
+            <span>調速</span>
+            高慣性テンプ
           </div>
         </div>
 

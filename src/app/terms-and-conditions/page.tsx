@@ -45,8 +45,8 @@ export default function TermsPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Terms and Conditions"
-        title="ご利用条件とご購入前の確認事項。"
+        eyebrow="利用規約"
+        title="ウェブサイトおよびサービスの利用規約"
         lead="時ノ匠のウェブサイト、予約制コンサルテーション、限定時計のご案内に関する基本条件を定めています。"
       />
       <section className="section-shell">

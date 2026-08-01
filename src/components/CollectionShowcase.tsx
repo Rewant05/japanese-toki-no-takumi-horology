@@ -5,7 +5,7 @@ export default function CollectionShowcase() {
   return (
     <section className="section-shell" aria-labelledby="collections-title">
       <div className="section-heading">
-        <p className="micro-label">Collections</p>
+        <p className="micro-label">コレクション</p>
         <h2 id="collections-title">限定の時を、手の中へ。</h2>
         <p>
           量産ではなく、調整と仕上げに時間を預ける。五つのコレクションは、異なる日本の美意識と精度思想から生まれています。
@@ -25,21 +25,21 @@ export default function CollectionShowcase() {
               <span className="mini-dial-sub" />
             </div>
             <div className="mt-6">
-              <p className="text-xs uppercase tracking-[0.24em] text-steel">{watch.nameEn}</p>
+              <p className="text-xs tracking-[0.18em] text-steel">特別限定作</p>
               <h3 className="mt-2 text-3xl font-semibold text-ivory">{watch.nameJa}</h3>
               <p className="mt-3 text-sm leading-7 text-ivory/70">{watch.tagline}</p>
             </div>
             <div className="mt-6 space-y-3 text-sm text-ivory/60">
               <div className="flex items-center justify-between gap-3 border-t border-white/10 pt-4">
-                <span>Case</span>
+                <span>ケース径</span>
                 <span className="text-ivory">{watch.specs.caseDiameter}</span>
               </div>
               <div className="flex items-center justify-between gap-3">
-                <span>Reserve</span>
+                <span>パワーリザーブ</span>
                 <span className="text-ivory">{watch.specs.powerReserve}</span>
               </div>
               <div className="flex items-center justify-between gap-3">
-                <span>Edition</span>
+                <span>限定生産</span>
                 <span className="text-gold">{watch.limited}</span>
               </div>
             </div>

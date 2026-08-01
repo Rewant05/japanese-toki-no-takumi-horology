@@ -12,8 +12,8 @@ export default function ContactPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Contact"
-        title="ご質問の奥にある用途まで伺います。"
+        eyebrow="お問い合わせ"
+        title="ご案内、仕様、整備についての相談。"
         lead="購入前のご相談からメンテナンスまで、時ノ匠のコンシェルジュが内容を確認し、最適な担当者へ引き継ぎます。"
       />
       <ContactSection />

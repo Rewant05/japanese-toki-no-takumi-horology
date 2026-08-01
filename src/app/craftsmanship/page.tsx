@@ -10,17 +10,17 @@ export const metadata: Metadata = {
 
 const craftBlocks = [
   {
-    label: "Dial",
+    label: "文字盤",
     title: "文字盤の深度",
     text: "琺瑯、ラッカー、サンドブラスト、微細彫刻をモデルごとに使い分け、光が面で跳ねず、奥へ沈むような質感を整えます。",
   },
   {
-    label: "Hands",
+    label: "針と植字",
     title: "針と植字",
     text: "針の先端を目盛りの内側へわずかに収め、時刻が読みやすく、同時に余白を壊さない長さへ調整します。",
   },
   {
-    label: "Finish",
+    label: "仕上げ",
     title: "面取りと研磨",
     text: "鏡面と筋目の境界に丸みを出しすぎず、光が一瞬だけ金属の角に残る状態まで手で追い込みます。",
   },
@@ -30,7 +30,7 @@ export default function CraftsmanshipPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Craftsmanship"
+        eyebrow="匠の技"
         title="手作業は、精度を曖昧にしないためにある。"
         lead="時ノ匠の工房では、手仕事を情緒ではなく精密調整の手段として扱います。測り、組み、観察し、必要な箇所だけを磨く。その繰り返しです。"
       />

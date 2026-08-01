@@ -1,12 +1,12 @@
 import Link from "next/link";
 
 const footerLinks = [
-  { href: "/collections", label: "Collections" },
-  { href: "/craftsmanship", label: "Craftsmanship" },
-  { href: "/movement", label: "Movement" },
-  { href: "/appointment", label: "Appointment" },
-  { href: "/privacy-policy", label: "Privacy Policy" },
-  { href: "/terms-and-conditions", label: "Terms" },
+  { href: "/collections", label: "コレクション" },
+  { href: "/craftsmanship", label: "匠の技" },
+  { href: "/movement", label: "ムーブメント" },
+  { href: "/appointment", label: "来店予約" },
+  { href: "/privacy-policy", label: "プライバシーポリシー" },
+  { href: "/terms-and-conditions", label: "利用規約" },
 ];
 
 export default function Footer() {
@@ -21,8 +21,8 @@ export default function Footer() {
               </span>
               <span>
                 <span className="block text-lg font-semibold tracking-refined text-ivory">時ノ匠</span>
-                <span className="block text-[0.64rem] uppercase tracking-[0.28em] text-steel">
-                  Toki no Takumi
+                <span className="block text-[0.64rem] tracking-[0.2em] text-steel">
+                  銀座 アトリエ
                 </span>
               </span>
             </Link>
@@ -48,8 +48,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-steel sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Toki no Takumi. All rights reserved.</p>
-          <p>Japanese Precision Horology</p>
+          <p>© 2026 時ノ匠 All rights reserved.</p>
+          <p>日本製 高級精密機械式時計</p>
         </div>
       </div>
     </footer>

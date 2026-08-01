@@ -5,12 +5,12 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const navItems = [
-  { href: "/about", label: "ブランド", en: "About" },
-  { href: "/collections", label: "コレクション", en: "Collections" },
-  { href: "/craftsmanship", label: "匠の技", en: "Craftsmanship" },
-  { href: "/movement", label: "ムーブメント", en: "Movement" },
-  { href: "/heritage", label: "系譜", en: "Heritage" },
-  { href: "/faq", label: "FAQ", en: "FAQ" },
+  { href: "/about", label: "ブランド" },
+  { href: "/collections", label: "コレクション" },
+  { href: "/craftsmanship", label: "匠の技" },
+  { href: "/movement", label: "ムーブメント" },
+  { href: "/heritage", label: "系譜" },
+  { href: "/faq", label: "よくあるご質問" },
 ];
 
 export default function Navbar() {
@@ -28,8 +28,8 @@ export default function Navbar() {
             <span className="block whitespace-nowrap text-lg font-semibold tracking-refined text-ivory">
               時ノ匠
             </span>
-            <span className="block whitespace-nowrap text-[0.64rem] uppercase tracking-[0.28em] text-steel">
-              Toki no Takumi
+            <span className="block whitespace-nowrap text-[0.64rem] tracking-[0.2em] text-steel">
+              銀座 アトリエ
             </span>
           </span>
         </Link>
@@ -45,8 +45,7 @@ export default function Navbar() {
                   active ? "bg-gold/10 text-gold" : "text-ivory/75 hover:bg-white/10 hover:text-ivory"
                 }`}
               >
-                <span className="block leading-tight">{item.label}</span>
-                <span className="block text-[0.58rem] uppercase tracking-[0.2em] text-steel">{item.en}</span>
+                <span>{item.label}</span>
               </Link>
             );
           })}
@@ -85,7 +84,6 @@ export default function Navbar() {
                 onClick={() => setIsOpen(false)}
               >
                 <span>{item.label}</span>
-                <span className="text-xs uppercase tracking-[0.24em] text-steel">{item.en}</span>
               </Link>
             ))}
           </div>

@@ -13,7 +13,7 @@ export default function Home() {
     <>
       <section className="page-shell hero-grid">
         <div className="hero-copy">
-          <p className="hero-kicker">Japanese Precision Horology</p>
+          <p className="hero-kicker">日本製 高級精密機械式時計</p>
           <h1 className="hero-title">静けさを、秒で削り出す。</h1>
           <p className="hero-lead">
             時ノ匠 / Toki no Takumi は、日本の手仕事と精密工学を重ねる機械式時計ブランド。限定生産、手組みムーブメント、予約制のコンサルテーションで、長く受け継がれる一本を仕立てます。
@@ -32,7 +32,7 @@ export default function Home() {
               <span>針長と植字位置の調整単位</span>
             </div>
             <div className="hero-stat">
-              <strong>15 days</strong>
+              <strong>15 日間</strong>
               <span>全個体の歩度検査期間</span>
             </div>
             <div className="hero-stat">

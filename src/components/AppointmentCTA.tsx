@@ -5,7 +5,7 @@ export default function AppointmentCTA() {
     <section className="section-shell">
       <div className="appointment-cta reveal-panel">
         <div>
-          <p className="micro-label">Private Appointment</p>
+          <p className="micro-label">個別来店予約</p>
           <h2 className="mt-4 text-balance text-4xl font-semibold leading-tight text-ivory sm:text-5xl">
             一本を選ぶ前に、時間の使い方を伺います。
           </h2>

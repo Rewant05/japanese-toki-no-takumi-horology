@@ -5,7 +5,7 @@ export default function HeritageSection() {
     <section className="section-shell" aria-labelledby="heritage-title">
       <div className="heritage-grid">
         <div className="reveal-panel">
-          <p className="micro-label">Heritage</p>
+          <p className="micro-label">ブランドの系譜</p>
           <h2 id="heritage-title" className="mt-4 text-balance text-4xl font-semibold leading-tight text-ivory sm:text-5xl">
             精密さは、静けさの中で育つ。
           </h2>
@@ -19,7 +19,7 @@ export default function HeritageSection() {
 
         <div className="heritage-card reveal-panel">
           <div className="heritage-moon" aria-hidden="true" />
-          <p className="text-sm uppercase tracking-[0.28em] text-steel">Atelier Notes</p>
+          <p className="text-sm tracking-[0.2em] text-steel">工房記録</p>
           <ul className="mt-8 space-y-4">
             {atelierFacts.map((fact) => (
               <li key={fact} className="flex gap-3 text-sm leading-7 text-ivory/70">

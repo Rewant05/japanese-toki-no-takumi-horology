@@ -12,8 +12,8 @@ export default function FAQPage() {
   return (
     <>
       <PageIntro
-        eyebrow="FAQ"
-        title="相談前に知っておきたいこと。"
+        eyebrow="よくあるご質問"
+        title="ご来店、オーダー、整備への疑問に答えます。"
         lead="予約制販売、保証、メンテナンス、限定本数について、初回のお問い合わせで多い内容をまとめました。"
       />
       <FAQSection />

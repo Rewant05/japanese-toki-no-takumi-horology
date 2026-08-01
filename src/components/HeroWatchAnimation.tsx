@@ -48,10 +48,10 @@ export default function HeroWatchAnimation() {
           時ノ匠
         </text>
         <text x="210" y="310" textAnchor="middle" className="watch-label">
-          TOKI NO TAKUMI
+          銀座アトリエ
         </text>
         <text x="210" y="332" textAnchor="middle" className="watch-label-small">
-          GINZA · JAPAN
+          日本製 高慣性手巻
         </text>
 
         <g className="hour-hand">

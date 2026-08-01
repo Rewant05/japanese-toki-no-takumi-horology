@@ -4,7 +4,7 @@ export default function CraftsmanshipTimeline() {
   return (
     <section className="section-shell" aria-labelledby="timeline-title">
       <div className="section-heading">
-        <p className="micro-label">Craftsmanship Timeline</p>
+        <p className="micro-label">制作工程</p>
         <h2 id="timeline-title">完成までの五つの呼吸。</h2>
         <p>
           デザインから最終検査まで、工程を急がせないこと。時ノ匠の品質は、手を止めて観察する時間から生まれます。
