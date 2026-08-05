@@ -343,13 +343,15 @@ main {
 
 .mini-dial-hand {
   position: absolute;
-  left: calc(50% - 1px);
-  bottom: 50%;
+  left: 50%;
+  top: 50%;
   width: 2px;
-  height: 36%;
+  height: 38%;
   background: var(--sakura);
   border-radius: 99px;
-  transform-origin: bottom center;
+  transform: translate(-50%, -100%) rotate(0deg);
+  transform-origin: 50% 100%;
+  will-change: transform;
   animation: miniTick 12s steps(12, end) infinite;
 }
 
@@ -367,11 +369,14 @@ main {
 .mini-dial::after {
   content: "";
   position: absolute;
+  left: 50%;
+  top: 50%;
   width: 6px;
   height: 6px;
   border-radius: 999px;
   background: var(--gold);
   border: 1px solid var(--obsidian);
+  transform: translate(-50%, -50%);
 }
 
 .spec-card,
@@ -433,16 +438,18 @@ main {
   min-height: 21rem;
 }
 
+.gear {
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
 .gear-clockwise {
   animation: gearSpin 18s linear infinite;
-  transform-origin: 380px 230px;
-  transform-box: view-box;
 }
 
 .gear-counter {
   animation: gearSpinReverse 13s linear infinite;
-  transform-origin: 490px 215px;
-  transform-box: view-box;
 }
 
 .balance-assembly {
@@ -768,7 +775,7 @@ main {
 
 @keyframes miniTick {
   to {
-    transform: rotate(360deg);
+    transform: translate(-50%, -100%) rotate(360deg);
   }
 }
 

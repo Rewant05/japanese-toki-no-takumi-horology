@@ -42,7 +42,7 @@ export default function MovementBreakdown() {
               />
             </g>
 
-            <g className="gear gear-clockwise" style={{ transformOrigin: "380px 230px" }}>
+            <g className="gear gear-clockwise">
               <circle cx="380" cy="230" r="55" fill="url(#steelCore)" opacity="0.25" />
               <circle cx="380" cy="230" r="45" fill="rgba(8,9,13,0.82)" stroke="#8f969a" strokeWidth="2" />
               <circle cx="380" cy="230" r="11" fill="#c8a95a" />
@@ -61,7 +61,7 @@ export default function MovementBreakdown() {
               ))}
             </g>
 
-            <g className="gear gear-counter" style={{ transformOrigin: "490px 215px" }}>
+            <g className="gear gear-counter">
               <circle cx="490" cy="215" r="38" fill="rgba(143,150,154,0.13)" stroke="#8f969a" strokeWidth="2" />
               <circle cx="490" cy="215" r="9" fill="#f5efe3" />
               {gearTeeth.slice(0, 12).map((tooth) => (
